@@ -15,16 +15,21 @@ I build practical AI products that turn language models into tools people can us
 - **Automation** — connecting knowledge, daily work and repetitive processes
 - **Developer Tools** — CLI/TUI applications and practical engineering utilities
 
-## Featured projects / 代表项目
+## Experience / 工作经验
 
-| Project | What it does |
-| --- | --- |
-| [PanWithU](https://github.com/Pan-Binghong/PanWithU) | An AI-powered CLI companion for English muscle-memory practice, built for people who work at the keyboard. |
-| [OmniAsk](https://github.com/Pan-Binghong/OmniAsk) | Experiments and tooling around practical LLM-powered question answering. |
-| [LLMs_API](https://github.com/Pan-Binghong/LLMs_API) | Python integrations and experiments for working with large language model APIs. |
-| [daily-learning](https://github.com/Pan-Binghong/daily-learning) | Automatically syncs learning notes from Notion into a GitHub knowledge archive. |
-| [post-time](https://github.com/Pan-Binghong/post-time) | A scheduled email delivery and tracking system. |
-| [Work-Script](https://github.com/Pan-Binghong/Work-Script) | Reusable scripts for image processing, text processing and API workflows. |
+My work sits between AI research and production engineering. I design and deliver LLM-powered applications, connect models with real business workflows, and build the backend systems needed to keep those applications reliable.
+
+我的工作横跨 AI 算法与工程落地：将大语言模型接入真实业务流程，并负责支撑 AI 应用稳定运行的后端、数据和自动化能力。
+
+- Build production-oriented LLM applications and agent workflows
+- Integrate model APIs, tools, retrieval and structured business data
+- Develop Python backend services, internal APIs and data-processing pipelines
+- Automate document, text, image and operational workflows
+- Turn early AI prototypes into maintainable products with practical user experiences
+
+## Featured Projects / 代表项目
+
+<!-- Projects will be added later. -->
 
 ## Toolbox / 技术栈
 
